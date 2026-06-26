@@ -1,5 +1,5 @@
 const db = require("../config/db");
-const { notificarNuevoApoyo } = require("../services/notificacion.service");
+const { notificarNuevoApoyo } = require("../services/notificacion.services");
 
 exports.listarApoyosPorCausa = (req, res) => {
   const { causaId } = req.params;
