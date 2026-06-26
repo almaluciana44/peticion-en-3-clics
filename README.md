@@ -4,7 +4,20 @@ Plataforma comunitaria para crear causas, registrar apoyos y generar un PDF cole
 
 ## Objetivo
 
-Construir una herramienta sencilla de participación ciudadana que permita organizar solicitudes comunitarias y registrar apoyos.
+Construir una herramienta sencilla de participación ciudadana para organizar causas comunitarias y evidenciar apoyos ciudadanos sin recolectar datos sensibles.
+
+## Tecnologías
+
+- Node.js
+- Express
+- SQLite
+- HTML
+- CSS
+- JavaScript
+- PDFKit
+- n8n opcional
+- Telegram opcional
+
 
 ## Instalación
 
